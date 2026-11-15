@@ -5,15 +5,38 @@ FrameWidgetClass {
    {
     ImageWidgetClass "{5846F58BB2187316}" {
      Prefab "{5846F58BB2187316}"
-     Texture "{E00E1378199F3FCD}Images/Render_ww4.edds"
+     Slot FrameWidgetSlot "{5846E4237EACF530}" {
+      OffsetLeft 0
+      OffsetTop 0
+      SizeX 1920
+      OffsetRight -1920
+      SizeY 1080
+      OffsetBottom -1080
+     }
+     Texture "{B911AB14FCD939DC}Images/image_93.edds"
     }
     ImageWidgetClass "{584893C7E6E54421}" {
      Prefab "{584893C7E6E54421}"
+     "Is Enabled" 0
+     "Is Visible" 0
+    }
+    ImageWidgetClass "{5848817CF64AB6D6}" {
+     Prefab "{5848817CF64AB6D6}"
+     "Is Enabled" 0
      "Is Visible" 0
     }
     ImageWidgetClass "{5848817CF2755364}" {
      Prefab "{5848817CF2755364}"
+     "Is Enabled" 0
      "Is Visible" 0
+    }
+    ImageWidgetClass "{584700E450E15CF0}" {
+     Prefab "{584700E450E15CF0}"
+     Opacity 1
+     Size 3840 2160
+     Mask "{4825491ACD202C43}UI/Textures/ScreenEffects/Suppression/suppressionVignette_alphaMask200.edds"
+     "Transition width" 1
+     Progress 0.55
     }
    }
   }
